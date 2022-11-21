@@ -1,1 +1,1 @@
-[ER-диаграмму проекта TestGuru](https://drive.google.com/file/d/1Fkj3GZxJr2bNtrzcNHUcgVLtYBU1_b_M/view?usp=sharing)
+[ER-диаграмму проекта TestGuru](https://app.diagrams.net/#G1Fkj3GZxJr2bNtrzcNHUcgVLtYBU1_b_M)
